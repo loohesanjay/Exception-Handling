@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exception Handling Dashboard</title>
+    <style>
+        body {
+            background-color: #F3F4F6; /* Concrete Gray */
+            font-family: 'Inter', sans-serif;
+            padding: 50px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            border-top: 10px solid #F97316; /* Safety Orange */
+            border-radius: 10px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: #1E293B; /* Navy */
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .card-list { padding: 30px; }
+        .error-card {
+            border: 2px solid #E5E7EB;
+            border-left: 5px solid #F97316;
+            margin-bottom: 20px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.2s;
+        }
+        .error-card:hover { background: #FFF7ED; }
+        .status-tag {
+            background: #F97316;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 0.8em;
+        }
+        h3 { margin: 0; color: #1E293B; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Exception Handling System</h1>
+        <p>Catching errors before they crash the app.</p>
+    </div>
+    <div class="card-list">
+        <div class="error-card">
+            <div>
+                <h3>ATM Withdrawal</h3>
+                <p>Handles insufficient funds and invalid amounts.</p>
+            </div>
+            <a href="error_logs.txt" target="_blank" class="status-tag">CHECK LOGS</a>
+        </div>
+
+        <div class="error-card">
+            <div>
+                <h3>Division Guard</h3>
+                <p>Prevents crashes from <code>ZeroDivisionError</code>.</p>
+            </div>
+            <a href="error_logs.txt" target="_blank" class="status-tag">CHECK LOGS</a>
+        </div>
+
+        <div class="error-card">
+            <div>
+                <h3>JSON Integrity</h3>
+                <p>Catches <code>FileNotFound</code> or <code>JSONDecodeError</code>.</p>
+            </div>
+            <a href="error_logs.txt" target="_blank" class="status-tag">CHECK LOGS</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
